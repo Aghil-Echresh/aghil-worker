@@ -248,7 +248,7 @@ async function sendMessage() {
    BACKEND
 ========================= */
 
-async function sendToBackend(text) {\n\n  const clientId = getPersistentClientId();
+async function sendToBackend(text) {\n  const clientId = getPersistentClientId();\n\n  const clientId = getPersistentClientId();
 
   try {
 
