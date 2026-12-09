@@ -248,9 +248,7 @@ async function sendMessage() {
    BACKEND
 ========================= */
 
-async function sendToBackend(text) {\n  const clientId = getPersistentClientId();\n\n  const clientId = getPersistentClientId();
-
-  try {
+async function sendToBackend(text) {\n  const clientId = getPersistentClientId();\n  try {
 
     const response =
       await fetch(
@@ -267,9 +265,7 @@ async function sendToBackend(text) {\n  const clientId = getPersistentClientId()
 
           body: JSON.stringify({
 
-            message: text,
-
-            worker:
+            message: text,\n            clientId,\n            worker:
               getWorkerSettings(),
 
             memory:
