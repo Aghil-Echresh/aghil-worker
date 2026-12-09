@@ -248,7 +248,9 @@ async function sendMessage() {
    BACKEND
 ========================= */
 
-async function sendToBackend(text) {\n  const clientId = getPersistentClientId();\n  try {
+async function sendToBackend(text) {
+  const clientId = getPersistentClientId();
+  try {
 
     const response =
       await fetch(
@@ -265,7 +267,9 @@ async function sendToBackend(text) {\n  const clientId = getPersistentClientId()
 
           body: JSON.stringify({
 
-            message: text,\n            clientId,\n            worker:
+            message: text,
+            clientId,
+            worker:
               getWorkerSettings(),
 
             memory:
@@ -662,4 +666,10 @@ function escapeHtml(text) {
     text;
 
   return div.innerHTML;
-}\n\nfunction getPersistentClientId() {\n  let id = localStorage.getItem("aghil_worker_client_id");\n  if (!id) { id = crypto.randomUUID().replace(/-/g, ""); localStorage.setItem("aghil_worker_client_id", id); }\n  return id;\n}\n
+}
+
+function getPersistentClientId() {
+  let id = localStorage.getItem("aghil_worker_client_id");
+  if (!id) { id = crypto.randomUUID().replace(/-/g, ""); localStorage.setItem("aghil_worker_client_id", id); }
+  return id;
+}
