@@ -5,9 +5,7 @@ const AGHIL_CONFIG = {
   version: "1.0.0",
 
   api: {
-    enabled: false,
-
-    workerUrl: "",
+    enabled: true,\n\n    workerUrl: "https://aghil-worker.aghilechresh83.workers.dev",
 
     endpoint: "/api/chat"
   },
