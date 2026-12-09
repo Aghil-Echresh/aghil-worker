@@ -248,7 +248,7 @@ async function sendMessage() {
    BACKEND
 ========================= */
 
-async function sendToBackend(text) {
+async function sendToBackend(text) {\n\n  const clientId = getPersistentClientId();
 
   try {
 
@@ -666,4 +666,4 @@ function escapeHtml(text) {
     text;
 
   return div.innerHTML;
-}
+}\n\nfunction getPersistentClientId() {\n  let id = localStorage.getItem("aghil_worker_client_id");\n  if (!id) { id = crypto.randomUUID().replace(/-/g, ""); localStorage.setItem("aghil_worker_client_id", id); }\n  return id;\n}\n
